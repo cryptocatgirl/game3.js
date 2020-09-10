@@ -38,13 +38,13 @@ const SkeletonCard = styled(Card)`
   .skeleton {
     height: 100%;
     transform: translateX(100%);
-    animation: 1s leftToRight linear infinite;
+    animation: 600ms leftToRight linear infinite;
   }
 
   .skeleton-loader {
     background: #e0e0e0;
-    box-shadow: 0 0 20px 20px #e0e0e0;
-    width: 20px;
+    box-shadow: 0 0 30px 30px #e0e0e0;
+    width: 30px;
     height: 100%;
   }
 
