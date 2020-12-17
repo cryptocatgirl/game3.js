@@ -2,36 +2,37 @@
     <html>
         <head>
         <meta charset="utf-8" />
-        <title>Booter Example Game</title>
+        <title>Game3.js Example Page</title>
         <meta name="author" content="paul@outplay.games" />
-        <meta name="description" content="Zero-config template for creating open-source web games." />
-        <meta name="monetization" content="$ilp.uphold.com/k4eJGQUDF9nw" />
-        <meta property="og:image" content="https://polats.com/booter/assets/opengraph.png" />
-        <meta property="og:url" content="https://polats.com/booter"/>
-        <meta property="og:title" content="Booter Example Game" />
-        <meta property="og:description" content="Zero-config template for creating open-source web games." />
+        <meta name="description" content="Create Web 3 Games using Game3.js." />
+        <meta name="monetization" content="$ilp.uphold.com/pHxLaBLeLUqp" />
+        <meta property="og:image" content="https://alto-io.github.io/game3.js/assets/opengraph.png" />
+        <meta property="og:url" content="https://alto-io.github.io/game3.js"/>
+        <meta property="og:title" content="Game3.js Example Page" />
+        <meta property="og:description" content="Create Web 3 Games using Game3.js." />
         <meta property="og:type" content="website" />
         <link rel="shortcut icon" href="favicon.ico" />
-        <link rel="manifest" href="booter.webmanifest" />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-30485283-26"></script>
+        <link rel="manifest" href="game3js.webmanifest" />
+
+        <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-P4TRDBR"></script>
         <script src="./lib/phaser.3.24.1.min.js"></script>
-        <script src="./lib/booter.js"></script>
-        <script src="./pwa.js"></script>
+        <script src="./lib/game3.js"></script>
+        <script src="pwa.js"></script>
 
         <script>
 
         var gameScenes =
         [
-          booter.ExampleMainMenuScene
+          game3js.ExampleMainMenuScene
         ];
   
-        booter.GameManager.startGame(
+        game3js.GameManager.startGame(
           null,
           null,
           gameScenes);
   
         // We can override the Phaser config like:
-        // booter.GameManager.startGame(null,
+        // game3js.GameManager.startGame(null,
         //   {
         //     scale: {
         //     mode: Phaser.Scale.FIT,
@@ -46,6 +47,7 @@
 
         </head>
         <body>
+
             <div id="phaser3"></div>            
         </body>
 </html>

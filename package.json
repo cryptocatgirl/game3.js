@@ -8,10 +8,10 @@
     "url": "git+https://github.com/alto-io/game3.js.git"
   },
   "license": "MIT",
-  "main": "dist/booter.js",
-  "unpkg": "dist/booter.js",
+  "main": "dist/game3.js",
+  "unpkg": "dist/game3.js",
   "files": [
-    "dist/booter.js"
+    "dist/game3.js"
   ],
   "scripts": {
     "serve": "serve docs",

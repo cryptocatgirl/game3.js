@@ -12,26 +12,27 @@
         <meta property="og:description" content="@@description" />
         <meta property="og:type" content="website" />
         <link rel="shortcut icon" href="favicon.ico" />
-        <link rel="manifest" href="booter.webmanifest" />
+        <link rel="manifest" href="game3js.webmanifest" />
+
         <script async src="https://www.googletagmanager.com/gtag/js?id=@@gtag_id"></script>
         <script src="./lib/phaser.3.24.1.min.js"></script>
-        <script src="./lib/booter.js"></script>
-        <script src="./pwa.js"></script>
+        <script src="./lib/game3.js"></script>
+        <script src="pwa.js"></script>
 
         <script>
 
         var gameScenes =
         [
-          booter.ExampleMainMenuScene
+          game3js.ExampleMainMenuScene
         ];
   
-        booter.GameManager.startGame(
+        game3js.GameManager.startGame(
           null,
           null,
           gameScenes);
   
         // We can override the Phaser config like:
-        // booter.GameManager.startGame(null,
+        // game3js.GameManager.startGame(null,
         //   {
         //     scale: {
         //     mode: Phaser.Scale.FIT,
@@ -46,6 +47,7 @@
 
         </head>
         <body>
+
             <div id="phaser3"></div>            
         </body>
 </html>

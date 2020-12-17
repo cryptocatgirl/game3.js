@@ -33,21 +33,21 @@ var config = {
 
 var configDist = Object.assign({}, config, {
     output: {
-        library: 'booter',
+        library: 'game3js',
         libraryTarget: 'umd',
         umdNamedDefine: true,
-        filename: 'booter.js',
+        filename: 'game3.js',
         path: path.resolve(__dirname, 'dist'),
     }
 });
 
 
-var configDocs = Object.assign({}, config, {
+var configGithubPages = Object.assign({}, config, {
     output: {
-        library: 'booter',
+        library: 'game3js',
         libraryTarget: 'umd',
         umdNamedDefine: true,
-        filename: 'lib/booter.js',
+        filename: 'lib/game3.js',
         path: path.resolve(__dirname, 'docs'),
     },
     plugins: [
@@ -60,7 +60,7 @@ var configDocs = Object.assign({}, config, {
             chunksSortMode: 'auto'
           }),
           new HtmlWebpackPlugin({
-            filename: 'booter.webmanifest',
+            filename: 'game3js.webmanifest',
             template: 'src/template.webmanifest',
             inject: false,
             minify: false,
@@ -72,4 +72,4 @@ var configDocs = Object.assign({}, config, {
 });
 
 
-module.exports = [configDist, configDocs];
+module.exports = [configDist, configGithubPages];

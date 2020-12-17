@@ -44,7 +44,7 @@
             "type": "image/png"
         }
     ],
-    "start_url": "/",
+    "start_url": "/game3.js/booter",
     "display": "fullscreen",
     "theme_color": "#e7e7e7",
     "background_color": "#fdb535"
