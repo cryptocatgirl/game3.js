@@ -3,8 +3,7 @@ import * as nakamajs from '@heroiclabs/nakama-js';
 
 const TEST_ID = "test_id"
 
-// return a login provider on success
-const nakamaInitSdk = async (options) => {
+const getTourneyProvider = async (options) => {
 
     // initialize sdk    
      let client = new nakamajs.Client(
@@ -21,7 +20,7 @@ const nakamaInitSdk = async (options) => {
 
     if (session != null) {
 
-        let lp = new NakamaProvider(client);
+        let provider = new NakamaTourneyProvider(client);
 
         console.log('%c%s',
         'color: blue; background: white;',
@@ -29,44 +28,20 @@ const nakamaInitSdk = async (options) => {
         + options.url + ":" + options.port + " ---"
         )
         
-        return lp;
+        return provider;
     }
 
     console.error("unable to initialize SDK")
     return null;
 }
 
-class NakamaProvider {
+class NakamaTourneyProvider {
 
     client = null;
     session = null;
     
     constructor(client) {
         this.client = client;
-    }
-
-    login = async (loginObject) => {
-
-        try {
-            this.session = await this.client.authenticateEmail(
-                {
-                email: loginObject.username,
-                password: loginObject.password,
-                create: true   
-                }
-            )
-
-            return this.session
-            
-        } catch (e) {
-            console.error("Login failed [" + e.status + ":" + e.statusText + "]"); 
-         }
-    
-         return null;
-    }    
-
-    logout = () => {
-        this.session = null;
     }
 
     refreshSession = async () => {
@@ -117,5 +92,5 @@ class NakamaProvider {
 }
 
 export {
-    nakamaInitSdk
+    getTourneyProvider
 };
